@@ -9,20 +9,19 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
     "expo": "~51.0.0",
-    "expo-gl": "~14.0.2",
-    "expo-asset": "~10.0.10",
-    "expo-file-system": "~17.0.1",
+    "expo-asset": "~12.0.13",
+    "expo-file-system": "~19.0.23",
+    "expo-gl": "~16.0.10",
     "expo-haptics": "~13.0.1",
     "expo-status-bar": "~1.12.1",
     "react": "18.2.0",
     "react-native": "0.74.5",
-    "three": "^0.166.1",
-    "@react-three/fiber": "^8.17.10",
-    "@react-three/drei": "^9.114.0",
-    "@react-three/native": "^1.0.0",
     "react-native-gesture-handler": "~2.16.1",
     "react-native-reanimated": "~3.10.1",
+    "three": "^0.166.1",
     "zustand": "^4.5.5"
   },
   "devDependencies": {
